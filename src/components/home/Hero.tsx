@@ -1,3 +1,8 @@
+'use client' // <==== INI YANG WAJIB DITAMBAHKAN!
+
+// ... sisa kode
+
+
 import { motion } from 'framer-motion'
 
 export default function Hero() {
