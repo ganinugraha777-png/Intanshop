@@ -11,15 +11,17 @@ export default function CategoryCards() {
   ]
 
   return (
-    <section className="px-6 py-12 max-w-6xl mx-auto">
-      <h2 className="text-2xl font-bold mb-8 text-[#F5F1E8]">Jelajahi Kategori</h2>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-        {categories.map((cat) => (
-          <div key={cat.name} className="bg-[#182131] p-6 rounded-xl hover:border hover:border-[#D8B879]/50 transition">
-            <h3 className="text-lg font-semibold text-[#F5F1E8] mb-2">{cat.name}</h3>
-            <p className="text-sm text-[#A4ACBA]">{cat.count}</p>
-          </div>
-        ))}
+    <section style={{padding: '3rem 1.5rem'}}>
+      <div style={{maxWidth: '64rem', margin: '0 auto'}}>
+        <h2 style={{fontSize: '1.5rem', fontWeight: 'bold', color: '#F5F1E8', marginBottom: '2rem'}}>Jelajahi Kategori</h2>
+        <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '1rem'}}>
+          {categories.map((cat) => (
+            <div key={cat.name} style={{backgroundColor: '#182131', padding: '1.5rem', borderRadius: '0.75rem'}}>
+              <h3 style={{fontSize: '1.125rem', fontWeight: 600, color: '#F5F1E8', marginBottom: '0.5rem'}}>{cat.name}</h3>
+              <p style={{fontSize: '0.875rem', color: '#A4ACBA'}}>{cat.count}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   )
