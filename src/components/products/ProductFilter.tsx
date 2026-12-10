@@ -8,7 +8,10 @@ interface ProductFilterProps {
 export default function ProductFilter({ setFilteredProducts }: ProductFilterProps) {
   const [selectedCategory, setSelectedCategory] = useState('')
 
-  const categories = [...new Set(demoProducts.map(p => p.category))]
+  const categorySet = new Set<string>();
+demoProducts.forEach(p => categorySet.add(p.category));
+const categories = Array.from(categorySet);
+
 
   const handleFilter = () => {
     let filtered = [...demoProducts]
