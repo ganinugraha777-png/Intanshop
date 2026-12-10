@@ -1,3 +1,9 @@
+'use client'
+import { useState } from 'react'
+import { Search, Heart, Menu, X } from 'lucide-react'
+
+// ... sisa kode tetap sama
+
 import { Search, Heart, Menu, X } from 'lucide-react'
 import { useState } from 'react'
 
