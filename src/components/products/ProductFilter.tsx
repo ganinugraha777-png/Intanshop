@@ -1,3 +1,6 @@
+'use client'
+// ... sisa import
+
 import { useState } from 'react'
 import { demoProducts } from '@/lib/demo-data'
 
