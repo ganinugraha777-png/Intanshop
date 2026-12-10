@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-primary text-ivory font-sans">
+    <main className="min-h-screen bg-[#080B12] text-[#F5F1E8] font-sans">
       {/* Hero Section */}
       <section className="px-6 py-16 md:py-24 max-w-4xl mx-auto">
         <h1 className="text-3xl md:text-5xl font-bold leading-tight mb-6">
@@ -11,19 +11,19 @@ export default function Home() {
           <br />
           Dengan Cara yang Lebih Cerdas.
         </h1>
-        <p className="text-muted text-base md:text-lg mb-8 max-w-2xl">
+        <p className="text-[#A4ACBA] text-base md:text-lg mb-8 max-w-2xl">
           Jelajahi ribuan pilihan produk dari berbagai kategori. Temukan yang kamu butuhkan dalam satu pengalaman belanja yang lebih mudah.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <Link
             href="#"
-            className="bg-gold text-primary px-8 py-3 rounded-full font-semibold text-center hover:opacity-90 transition"
+            className="bg-[#D8B879] text-[#080B12] px-8 py-3 rounded-full font-semibold text-center hover:opacity-90 transition"
           >
             Jelajahi Produk
           </Link>
           <Link
             href="#"
-            className="border border-gold text-gold px-8 py-3 rounded-full font-semibold text-center hover:bg-gold hover:text-primary transition"
+            className="border border-[#D8B879] text-[#D8B879] px-8 py-3 rounded-full font-semibold text-center hover:bg-[#D8B879] hover:text-[#080B12] transition"
           >
             Cari Kategori
           </Link>
@@ -46,10 +46,10 @@ export default function Home() {
           ].map((category) => (
             <div
               key={category.name}
-              className="bg-surface p-6 rounded-xl border border-transparent hover:border-gold/50 transition cursor-pointer"
+              className="bg-[#182131] p-6 rounded-xl border border-transparent hover:border-[#D8B879]/50 transition cursor-pointer"
             >
               <h3 className="text-lg font-semibold mb-2">{category.name}</h3>
-              <p className="text-sm text-muted">{category.count}</p>
+              <p className="text-sm text-[#A4ACBA]">{category.count}</p>
             </div>
           ))}
         </div>
