@@ -10,12 +10,12 @@ export default function ProductCards() {
 
   return (
     <section className="px-6 py-12 max-w-6xl mx-auto">
-      <h2 className="text-2xl font-bold mb-8 text-ivory">Produk Pilihan</h2>
+      <h2 className="text-2xl font-bold mb-8 text-[#F5F1E8]">Produk Pilihan</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {products.map((prod) => (
-          <div key={prod.name} className="bg-surface p-6 rounded-xl hover:border hover:border-gold/50 transition">
-            <h3 className="text-lg font-semibold text-ivory mb-2">{prod.name}</h3>
-            <p className="text-gold text-xl font-bold">{prod.price}</p>
+          <div key={prod.name} className="bg-[#182131] p-6 rounded-xl hover:border hover:border-[#D8B879]/50 transition">
+            <h3 className="text-lg font-semibold text-[#F5F1E8] mb-2">{prod.name}</h3>
+            <p className="text-[#D8B879] text-xl font-bold">{prod.price}</p>
           </div>
         ))}
       </div>
