@@ -12,12 +12,12 @@ export default function CategoryCards() {
 
   return (
     <section className="px-6 py-12 max-w-6xl mx-auto">
-      <h2 className="text-2xl font-bold mb-8 text-ivory">Jelajahi Kategori</h2>
+      <h2 className="text-2xl font-bold mb-8 text-[#F5F1E8]">Jelajahi Kategori</h2>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {categories.map((cat) => (
-          <div key={cat.name} className="bg-surface p-6 rounded-xl hover:border hover:border-gold/50 transition">
-            <h3 className="text-lg font-semibold text-ivory mb-2">{cat.name}</h3>
-            <p className="text-sm text-muted">{cat.count}</p>
+          <div key={cat.name} className="bg-[#182131] p-6 rounded-xl hover:border hover:border-[#D8B879]/50 transition">
+            <h3 className="text-lg font-semibold text-[#F5F1E8] mb-2">{cat.name}</h3>
+            <p className="text-sm text-[#A4ACBA]">{cat.count}</p>
           </div>
         ))}
       </div>
